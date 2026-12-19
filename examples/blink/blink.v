@@ -21,10 +21,10 @@
 `timescale 1 ns/1 ps
 
 module blink (
-    input wire clk,  // 12 MHz input clock (iCEBreaker onboard oscillator)
-    output wire ledr,
-    output wire ledg,
-    output wire rgb_b);
+    input wire clk,  // Onboard oscillator
+    output wire led_0,
+    output wire led_1,
+    output wire led_2);
 
     reg [24:0] counter = 0;
 
@@ -33,8 +33,8 @@ module blink (
         counter <= counter + 1'b1;
     end
 
-    assign ledr = counter[24];
-    assign ledg = counter[23];
-    assign rgb_b = counter[22];
+    assign led_0 = counter[24];
+    assign led_1 = counter[23];
+    assign led_2 = counter[22];
 
 endmodule  // blink

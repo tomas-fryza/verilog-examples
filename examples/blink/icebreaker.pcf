@@ -16,13 +16,13 @@ set_io clk 35
 # set_io btn 10
 
 # -------- LEDs --------
-set_io ledr 11
-set_io ledg 37
+set_io led_0 11
+set_io led_1 37
 
 # -------- RGB LED (PWM-capable pins) --------
 # set_io rgb_r 39
 # set_io rgb_g 40
-set_io rgb_b 41
+set_io led_2 41
 
 # -------- UART (FTDI / USB bridge) --------
 # set_io rx 6

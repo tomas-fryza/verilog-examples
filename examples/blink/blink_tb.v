@@ -3,13 +3,13 @@
 module blink_tb;
 
     reg clk = 0;
-    wire led_r, led_g, led_b;
+    wire led_0, led_1, led_2;
 
     blink dut (
         .clk  (clk),
-        .led_r(led_r),
-        .led_g(led_g),
-        .led_b(led_b)
+        .led_0(led_0),
+        .led_1(led_1),
+        .led_2(led_2)
     );
 
     initial begin
@@ -17,17 +17,17 @@ module blink_tb;
         $dumpvars(0, blink_tb);
 
         $display("\nStarting simulation...\n");
-        $display("  Time | R G B");
+        $display("  Time | 0 1 2");
         $display("-------+------");
 
         // Use the monitor task to automaticaly display any change
-        $monitor("%6d | %b %b %b", $time, led_r, led_g, led_b);
+        $monitor("%6d | %b %b %b", $time, led_0, led_1, led_2);
 
         forever #5 clk = !clk;
     end
 
     initial begin
-        #1000000;
+        #100000;
 
         $display("\nSimulation finished\n");
         $finish;

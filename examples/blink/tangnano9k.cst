@@ -1,0 +1,14 @@
+// Tang Nano 9K (GW1NR-9) pin constraints
+// Gowin CST format; this is not an iCE40 PCF file.
+
+// 27 MHz onboard oscillator
+IO_LOC "clk" 52;
+IO_PORT "clk" IO_TYPE=LVCMOS33;
+
+// Onboard LEDs are active-low and red; these retain the blink module's port names.
+IO_LOC "led_0" 10;
+IO_PORT "led_0" IO_TYPE=LVCMOS18 DRIVE=8;
+IO_LOC "led_1" 11;
+IO_PORT "led_1" IO_TYPE=LVCMOS18 DRIVE=8;
+IO_LOC "led_2" 13;
+IO_PORT "led_2" IO_TYPE=LVCMOS18 DRIVE=8;
